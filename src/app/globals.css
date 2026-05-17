@@ -5,6 +5,13 @@ html {
 }
 
 body {
-  background: black;
+  margin: 0;
+  padding: 0;
+  background: #050816;
   color: white;
+  overflow-x: hidden;
+}
+
+* {
+  box-sizing: border-box;
 }
